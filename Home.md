@@ -9,7 +9,8 @@ http://www.ironpython.net/
 ## 連絡先
 バグを発見した場合はお手数ですが、[Github Issue](https://github.com/zyando/CurtainFireMakerPlugin/issues/new)までご報告頂けると助かります。
 
-それ以外の連絡はTwitter(@zyando79)まで。
+それ以外の連絡は下記メールアドレスまで。  
+zyando.iron79@gmail.com
 
 ## 免責事項
 当プラグインを使用して生じたいかなる損害に対しても、開発者は責任を負いません。
