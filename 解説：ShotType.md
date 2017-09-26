@@ -11,8 +11,10 @@
 |  STAR_M  |  中星弾  | 12 |  |
 |  DIA  |  結晶弾  | 5 |  |
 |  SCALE  |  鱗弾  | 10 |  |
+| BULLET | 銃弾 | 7 | |
 |  LASER  |  レーザー  | ? | ベジエ曲線の回転体 |
 |  LASER_LINE  |  レーザー  | 12 | 六角柱 |
 |  KNIFE  |  ナイフ  | 21 | 材質数が2 |
 | AMULET | 札弾 | 8 |  |
+| BUTTERFLY | 蝶弾 | 8 | ボーン数が3 |
 | MGR_CIR | 魔法陣 | 8 |  |
