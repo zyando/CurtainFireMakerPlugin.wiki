@@ -17,4 +17,4 @@
 |  KNIFE  |  ナイフ  | 21 | 材質数が2 |
 | AMULET | 札弾 | 8 |  |
 | BUTTERFLY | 蝶弾 | 8 | ボーン数が3 |
-| MGR_CIR | 魔法陣 | 8 |  |
+| MAGIC_CIRCLE | 魔法陣 | 8 |  |
