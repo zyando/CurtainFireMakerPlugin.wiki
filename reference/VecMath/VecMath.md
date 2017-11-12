@@ -14,7 +14,7 @@ Matrix3及びMatrix4は右手座標系で設計されている（つまり行優
 ## クラス
 名前 | 説明
 --- | ---
-EquationUtil | 2, 3, 4次方程式ソルバ―
+[EquationUtil](EquationUtil) | 2, 3, 4次方程式ソルバ―
 
 ## 構造体
 名前 | 説明
