@@ -2,7 +2,7 @@
 
 ## 仕様
 Matrix3及びMatrix4は右手座標系で設計されている（つまり行優先）。 
-<br></br> 
+<br></br>  
 一般的なQuaternionの積の定義は  
 <img src="https://latex.codecogs.com/gif.latex?\begin{bmatrix}&space;w_{1}\&space;v_{1}\&space;\end{bmatrix}&space;\begin{bmatrix}&space;w_{2}\&space;v_{2}\&space;\end{bmatrix}&space;=&space;\begin{bmatrix}&space;w_{1}w_{2}&space;-&space;v_{1}\cdot&space;v_{2}\&space;\&space;\&space;w_{1}v_{2}&space;&plus;&space;w_{2}v_{1}&space;&plus;v_{1}\times&space;v_{2}&space;\end{bmatrix}"/>  
 だが、ここでは  
