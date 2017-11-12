@@ -1,6 +1,8 @@
+# Entity
+
 三次元空間上に存在するオブジェクトの基幹クラス。
 
-### プロパティ
+## プロパティ
 
 名前 | 型 | 説明
 -----|---|-----
@@ -24,27 +26,27 @@ MotionInterpolation  | MotionInterpolation  |  モーション補間曲線を取
 World  | World  |  Worldを取得する
 EntityId  | int  | 一意なIdを取得する  
 
-### コンストラクタ
+## コンストラクタ
 
-* #### Entity(World, Entity)
+* ### Entity(World, Entity)
 
 型 | 説明
 -----|-----
 World  | World
 Entity  |  親エンティティ。デフォルト引数はnull
 
-### メソッド
+## メソッド
 
-* #### OnSpawn()
+* ### OnSpawn()
 Worldに配置する
 
-* #### \__call__()
+* ### \__call__()
 OnSpawnに同じ。Pythonの特殊メソッド用
 
-* #### OnDeath()
+* ### OnDeath()
 Worldから取り除く
 
-* #### SetMotionInterpolationCurve(Vector2, Vector2, int)
+* ### SetMotionInterpolationCurve(Vector2, Vector2, int)
 モーション補間曲線を設定する
 
 型 | 説明
@@ -53,7 +55,7 @@ Vector2  | 三次ベジェ曲線の制御点
 Vector2  | 三次ベジェ曲線の制御点
 int  | 補間するフレーム数  
 
-* #### AddTask(PythonFunction, int, int, int)
+* ### AddTask(PythonFunction, int, int, int)
 タスクを追加する。  
 Pythonから通常の関数を渡せばPythonFunctionに変換されるので特に気にしなくていい
 
@@ -64,7 +66,7 @@ int  | 実行する間隔
 int  | 実行する回数  
 int  | 待機フレーム数  
 
-### 使用例
+## 使用例
 正直あまり使わない。  
 この例ではスコープ外の変数を変更するために使ってるが、  Python3ののlocalがあればこんなことはしていない。
 ```python
