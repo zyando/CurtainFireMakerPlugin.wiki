@@ -1,5 +1,5 @@
 4x4平方行列の構造体
-
+m00 ~ m22が回転を表す正規直行行列、m30 ~ m32が平行移動を想定している
 ## フィールド
 名前 | 型 | 説明
 -----|---|-----
@@ -60,12 +60,6 @@ Translation | Vector3 | m30 ~ m32をVector3として取得、設定する
 
 * ### Matrix4 SetRotation(Matrix4, Matrix3)
   回転を設定する
-
-* ### Matrix4 Scale(float,, float, float)
-  スケーリング行列を作成する
-
-* ### Matrix4 Scale(Vector3)
-  スケーリング行列を作成する
 
 * ### Matrix4 RotationAxis(Vector3, float)
   三次元ベクトルを軸に回転する行列を作成する  

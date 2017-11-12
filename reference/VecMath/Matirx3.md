@@ -1,4 +1,5 @@
 3x3平方行列の構造体
+正規直行行列を想定している
 
 ## フィールド
 名前 | 型 | 説明
@@ -37,12 +38,6 @@ Identity | Matrix3 | 単位行列
   行列式を返す
 
 ## staticメソッド
-* ### Matrix3 Scale(float,, float, float)
-  スケーリング行列を作成する
-
-* ### Matrix3 Scale(Vector3)
-  スケーリング行列を作成する
-
 * ### Matrix3 RotationAxis(Vector3, float)
   三次元ベクトルを軸に回転する行列を作成する  
 
