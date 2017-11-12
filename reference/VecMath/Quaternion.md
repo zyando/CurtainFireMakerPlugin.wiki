@@ -34,11 +34,6 @@ Identity | Quaternion | (0, 0, 0, 1)
 * ### Quaternion RotationAxis(Vecotr3, float)
   三次元ベクトルを軸に回転するクォータニオンを作成する  
 
-  型 | 説明
------|-----
-Vector3 | 回転軸
-float | 回転量
-
 * ### Quaternion Normalize(Quaternion)
   正規化されたクォータニオンを返す
 
