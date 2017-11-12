@@ -81,3 +81,17 @@ def shot_func():
 entity.AddTask(shot_func, 30, 10, 0)
 entity()
 ```
+<br></br>
+おまけPython3だった場合  （これで合ってる？）
+
+```python
+pos = Vector3.UnitZ
+
+def shot_func(rot = Quaternion.RotationAxis(Vector3.UnitY, RAD * 10)):
+	local pos
+	shot = EntityShot(world, "S", 0xA00000)
+	shot.Velocity = pos * 2.0
+	shot()
+	pos = pos * entity.Rot
+world.AddTask(shot_func, 30, 10, 0)
+```
