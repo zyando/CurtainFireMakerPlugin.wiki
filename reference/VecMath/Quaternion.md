@@ -30,6 +30,9 @@ Identity | Quaternion | (0, 0, 0, 1)
 * ### float Length()
   クォータニオンの長さを返す
 
+* ### bool IsNaN()
+  いずれかの要素がNaNかを返す
+
 ## staticメソッド
 * ### Quaternion RotationAxis(Vecotr3, float)
   三次元ベクトルを軸に回転するクォータニオンを作成する  
@@ -59,9 +62,6 @@ Identity | Quaternion | (0, 0, 0, 1)
 
 * ### Vector3 RotateVector(Vector3, Quaternion)
 	クォータニオンで回転されたベクトルを返す
-
-* ### bool IsNaN(Quaternion)
-  いづれかの要素がNaNかを返す
 
 * ### bool EpsilonEquals(Quaternion, Quaternion, float)
   誤差を許容して二つのクォータニオンを比べる  

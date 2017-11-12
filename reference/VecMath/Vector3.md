@@ -24,7 +24,7 @@ UnitZ | Vector3 | (0, 1, 0)
   ベクトルの長さを返す
 
 * ### bool IsNaN()
-  各要素のいづれかがNaNかを返す
+  各要素のいずれかがNaNかを返す
 
 ## staticメソッド
 * ### Vector3 Add(Vector3, Vector3)
