@@ -11,10 +11,10 @@ public class EntityShot : Entity
   
 名前 | 型 | 説明
 -----|----|--------------
-LocalMat  | [Matrix4](Matrix4)  | ローカル座標系の変換行列を取得、設定する
-WorldMat  | [Matrix4](Matrix4)  | ワールド座標系の変換行列を取得する  
-WorldPos  | [Vector3](Vector3)  | ワールド座標系の座標を取得する  
-WorldRot  | [Quaternion](Quaternion)  |  ワールド座標系の回転を取得する  
+LocalMat  | Matrix4  | ローカル座標系の変換行列を取得、設定する
+WorldMat  | Matrix4  | ワールド座標系の変換行列を取得する  
+WorldPos  | Vector3  | ワールド座標系の座標を取得する  
+WorldRot  | Quaternion  |  ワールド座標系の回転を取得する  
 ParentEntity  | Entity  | 親エンティティを取得する  
 FrameCount  | int  | ワールドに配置されてから経過したフレームを取得する  
 LivingLimit  | int  | ワールドから取り除かれるまでのフレームを取得、設定する  
@@ -30,10 +30,10 @@ EntityId  | int  | 一意なIdを取得する
 
 名前 | 型 | 説明
 -----|---|------------
-Pos  | [Vector3](Vector3)  | ローカル座標系の座標を取得、設定する<br/>値の更新を監視する
-Rot  | [Quaternion](Quaternion)  |  ローカル座標系の回転を取得、設定する<br/>値の更新を監視する
-Velocity  | [Vector3](Vector3)  |  1フレームの移動量を設定、取得する<br/>値の更新を監視する
-Upward  | [Vector3](Vector3)  | 上方向を表すベクトルを設定、取得する<br/>値の更新を監視する
+Pos  | Vector3  | ローカル座標系の座標を取得、設定する<br/>値の更新を監視する
+Rot  | Quaternion  |  ローカル座標系の回転を取得、設定する<br/>値の更新を監視する
+Velocity  | Vector3  |  1フレームの移動量を設定、取得する<br/>値の更新を監視する
+Upward  | Vector3  | 上方向を表すベクトルを設定、取得する<br/>値の更新を監視する
 
 * ### 新たに実装されたプロパティ
   
@@ -68,14 +68,14 @@ EntityShot | 親エンティティ、デフォルト引数はnull
 * ### AddBoneKeyFrame()
   RootBoneにキーフレームを登録する
 
-* ### AddBoneKeyFrame(PmxBoneData, [Vector3](Vector3), [Quaternion](Quaternion), CubicBezierCurve)
+* ### AddBoneKeyFrame(PmxBoneData, Vector3, Quaternion, CubicBezierCurve)
   引数のボーンにキーフレームを登録する
 
 型 | 説明
 ---|----------
 PmxBoneData | キーフレームを登録するボーン
-[Vector3](Vector3) | キーフレームに登録する座標
-[Quaternion](Quaternion) | キーフレームに登録する傾き
+Vector3 | キーフレームに登録する座標
+Quaternion | キーフレームに登録する傾き
 CubicBezierCurve | モーション補間曲線
 
 * ### AddMorphKeyFrame(PmxMorphData, int, float)
@@ -87,10 +87,10 @@ PmxMorphData | キーフレームを登録するモーフ
 int | 現在のフレーム数からのオフセット
 float | モーフウェイト。0 ~ 1の範囲
 
-* ### PmxMorphData CreateVertexMorph(string, Func<[Vector3](Vector3), [Vector3](Vector3)>)
+* ### PmxMorphData CreateVertexMorph(string, Func<Vector3, Vector3>)
   頂点モーフを作成する
 
 型 | 説明
 ---|------------
 string | 生成する頂点モーフ名
-Func<[Vector3](Vector3), [Vector3](Vector3)> | 頂点の座標が渡され、頂点モーフのオフセット量を返す。<br/>`lambda v: v * 2`なら三倍の大きさになる（1 + 2なので）
+Func<Vector3, Vector3> | 頂点の座標が渡され、頂点モーフのオフセット量を返す。<br/>`lambda v: v * 2`なら三倍の大きさになる（1 + 2なので）

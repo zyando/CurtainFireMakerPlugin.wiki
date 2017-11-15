@@ -28,8 +28,8 @@ Identity | Quaternion | (0, 0, 0, 1)
   [Matrix3](Matrix3)からクォータニオンを作成する  
   正規直行行列であることを想定している
 
-* ### Quaternion([Matrix4](Matrix4))
-  [Matrix4](Matrix4)からクォータニオンを作成する  
+* ### Quaternion(Matrix4)
+  Matrix4からクォータニオンを作成する  
   m00~m22部分が正規直行行列であることを想定している
 
 ## メソッド
@@ -66,7 +66,7 @@ Identity | Quaternion | (0, 0, 0, 1)
 * ### float Dot(Quaternion, Quaternion)
   二つのクォータニオンの内積を返す
 
-* ### [Vector3](Vector3) RotateVector([Vector3](Vector3), Quaternion)
+* ### Vector3 RotateVector(Vector3, Quaternion)
 	クォータニオンで回転されたベクトルを返す
 
 * ### bool EpsilonEquals(Quaternion, Quaternion, float)
@@ -83,7 +83,7 @@ Identity | Quaternion | (0, 0, 0, 1)
 \- | Quaternion (Quaternion) | Conjugate
 ~ | Quaternion (Quaternion) | Invert
 \* | Quaternion (Quaternion, Quaternion) | Mul
-\* | [Vector3](Vector3) ([Vector3](Vector3), Quaternion) | RotateVector
+\* | Vector3 (Vector3, Quaternion) | RotateVector
 ^ | Quaternion (Quaternion, float) | Pow
 
 

@@ -30,13 +30,13 @@ Identity | Matrix3 | 単位行列
 * ### Matrix3(float, float, float, float, float, float, float, float, float)
   m00 ~ m22の各要素から行列を作成する
 
-* ### Matrix3([Vector3](Vector3), [Vector3](Vector3), [Vector3](Vector3))
+* ### Matrix3(Vector3, Vector3, Vector3)
   各行ベクトルから行列を作成する
 
-* ### Matrix3([Matrix4](Matrix4))
+* ### Matrix3(Matrix4)
   m00 ~ m22の各要素から行列を作成する
 
-* ### Matrix3([Quaternion](Quaternion))
+* ### Matrix3(Quaternion)
   クォータニオンから回転を表す行列を作成する
 
 ## メソッド
@@ -44,15 +44,15 @@ Identity | Matrix3 | 単位行列
   行列式を返す
 
 ## staticメソッド
-* ### Matrix3 RotationAxis([Vector3](Vector3), float)
+* ### Matrix3 RotationAxis(Vector3, float)
   三次元ベクトルを軸に回転する行列を作成する  
 
-* ### Matrix3 LookAt([Vector3](Vector3), [Vector3](Vector3))
+* ### Matrix3 LookAt(Vector3, Vector3)
 
 型 | 説明
 --- | ---
-[Vector3](Vector3) | 前方向を表す三次元ベクトル
-[Vector3](Vector3) | 上方向を表す三次元ベクトル
+Vector3 | 前方向を表す三次元ベクトル
+Vector3 | 上方向を表す三次元ベクトル
 
 * ### Matrix3 Mul(Matrix3, Matrix3)
   二つの行列の積を返す
@@ -66,7 +66,7 @@ Identity | Matrix3 | 単位行列
 * ### Matrix3 Transpose(Matrix3)
   転置行列を返す
 
-* ### [Vector3](Vector3) Transform([Vector3](Vector3), Matrix3)
+* ### Vector3 Transform(Vector3, Matrix3)
   三次元の行ベクトルと行列の積を返す
  
 * ### bool EpsilonEquals(Matrix3, Matrix3, float)
@@ -78,5 +78,5 @@ Identity | Matrix3 | 単位行列
  :--:|---|---
 ~ | Matrix3 (Matrix3) | Invert
 \* | Matrix3 (Matrix3, Matrix3) | Mul
-\* | [Vector3](Vector3) ([Vector3](Vector3), Matrix3) | Mul
+\* | Vector3 (Vector3, Matrix3) | Mul
 \^ | Matrix3 (Matrix3, float) | Pow

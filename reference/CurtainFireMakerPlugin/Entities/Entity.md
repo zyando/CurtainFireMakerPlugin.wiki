@@ -10,14 +10,14 @@ public　abstract class Entity
 
 名前 | 型 | 説明
 -----|---|-----
-LocalMat  | [Matrix4](Matrix4)  | ローカル座標系の変換行列を取得、設定する
-Pos  | [Vector3](Vector3)  | ローカル座標系の座標を取得、設定する
-Rot  | [Quaternion](Quaternion)  |  ローカル座標系の回転を取得、設定する
-Velocity  | [Vector3](Vector3)  |  1フレームの移動量を設定、取得する
-Upward  | [Vector3](Vector3)  | 上方向を表すベクトルを設定、取得する
-WorldMat  | [Matrix4](Matrix4)  | ワールド座標系の変換行列を取得する  
-WorldPos  | [Vector3](Vector3)  | ワールド座標系の座標を取得する  
-WorldRot  | [Quaternion](Quaternion)  |  ワールド座標系の回転を取得する  
+LocalMat  | Matrix4  | ローカル座標系の変換行列を取得、設定する
+Pos  | Vector3  | ローカル座標系の座標を取得、設定する
+Rot  | Quaternion  |  ローカル座標系の回転を取得、設定する
+Velocity  | Vector3  |  1フレームの移動量を設定、取得する
+Upward  | Vector3  | 上方向を表すベクトルを設定、取得する
+WorldMat  | Matrix4  | ワールド座標系の変換行列を取得する  
+WorldPos  | Vector3  | ワールド座標系の座標を取得する  
+WorldRot  | Quaternion  |  ワールド座標系の回転を取得する  
 ParentEntity  | Entity  | 親エンティティを取得する  
 FrameCount  | int  | ワールドに配置されてから経過したフレームを取得する  
 LivingLimit  | int  | ワールドから取り除かれるまでのフレームを取得、設定する  
@@ -49,13 +49,13 @@ OnSpawnに同じ。Pythonの特殊メソッド用
 * ### OnDeath()
 Worldから取り除く
 
-* ### SetMotionInterpolationCurve([Vector2](Vector2), [Vector2](Vector2), int)
+* ### SetMotionInterpolationCurve(Vector2, Vector2, int)
 モーション補間曲線を設定する
 
 型 | 説明
 -----|-----
-[Vector2](Vector2)  | 三次ベジェ曲線の制御点
-[Vector2](Vector2)  | 三次ベジェ曲線の制御点
+Vector2  | 三次ベジェ曲線の制御点
+Vector2  | 三次ベジェ曲線の制御点
 int  | 補間するフレーム数  
 
 * ### AddTask(PythonFunction, int, int, int)
