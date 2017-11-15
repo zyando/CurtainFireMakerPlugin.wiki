@@ -1,5 +1,11 @@
 四次元ベクトルの構造体
 
+## 構文
+```csharp
+[Serializable]
+public struct Vector4
+```
+
 ## フィールド
 名前 | 型 | 説明
 -----|---|-----
