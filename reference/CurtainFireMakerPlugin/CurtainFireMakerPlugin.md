@@ -12,6 +12,7 @@ CurtainFireMakerPlugin–¼‘O‹óŠÔ
     * [ShotProperty](ShotProperty)
 * **[Mathematics](Mathematics)**
 * **[ShotTypes](ShotTypes)**
+    * [ShotType](ShotType)  
 * **[Solids](Solids)**
 * **[Tasks](Tasks)**
 * [World](World)
