@@ -7,6 +7,9 @@
 * IronPython<br>
 http://www.ironpython.net/
 
+また、ナイフ弾のモデルは咲楽様の弾幕作成用モデルを改変し使用させて頂きました。  
+http://seiga.nicovideo.jp/seiga/im5148449
+
 ## 連絡先
 バグを発見した場合はお手数ですが、[Github Issue](https://github.com/zyando/CurtainFireMakerPlugin/issues/new)までご報告頂けると助かります。
 
