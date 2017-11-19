@@ -42,7 +42,7 @@ Upward  | Vector3  | 上方向を表すベクトルを設定、取得する<br/>値の更新を監視する
 ModelData | ShotModelData | モデルデータを取得する
 RootBone | PmxBoneData | ルートボーンを取得する
 MaterialMorph | PmxMorphData | マテリアルモーフを取得する
-RecordType | IRecordType | キーフレーム記録の種類を取得、設定する
+Recording | IRecording | キーフレーム記録の種類を取得、設定する
 
 ## コンストラクタ
 
