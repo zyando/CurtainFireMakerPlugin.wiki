@@ -7,5 +7,5 @@
 ### チュートリアル
 * [チュートリアル](チュートリアル)
 
-### サンプル
-* [サンプル](サンプル)
+### 弾幕置き場
+* [CurtainFireScript](https://github.com/zyando/CurtainFireScript)
