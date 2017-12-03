@@ -7,12 +7,6 @@ CurtainFireMakerPlugin–¼‘O‹óŠÔ
 *  **[Entities](Entities)**
     * [Entity](Entity) 
     * [EntityShot](EntityShot)
-    * [EntityBone](EntityBone)
-    * [ShotModelData](ShotModelData)
-    * [ShotProperty](ShotProperty)
-* **[Mathematics](Mathematics)**
 * **[ShotTypes](ShotTypes)**
     * [ShotType](ShotType)  
-* **[Solids](Solids)**
-* **[Tasks](Tasks)**
 * [World](World)

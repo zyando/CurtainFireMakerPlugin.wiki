@@ -46,13 +46,23 @@ Recording | IRecording | キーフレーム記録の種類を取得、設定する
 
 ## コンストラクタ
 
-* ### EntityShot(World, string, int, EntityShot)
+* ### EntityShot(World, ShotType, int, EntityShot)
   
 型 | 説明
 ---|-----
 World | ワールド
-string | 弾の種類の名前。[ShotType](ShotType)参照
+ShotType | 弾の種類。[ShotType](ShotType)参照
 int | 24bitのRGB
+EntityShot | 親エンティティ、デフォルト引数はnull
+
+* ### EntityShot(World, ShotType, int、int, EntityShot)
+  
+型 | 説明
+---|-----
+World | ワールド
+ShotType | 弾の種類。[ShotType](ShotType)参照
+int | 24bitのRGB
+int | 弾のグループ。（準備中）参照
 EntityShot | 親エンティティ、デフォルト引数はnull
 
 * ### EntityShot(World, ShotProperty, EntityShot)
@@ -87,10 +97,9 @@ PmxMorphData | キーフレームを登録するモーフ
 int | 現在のフレーム数からのオフセット
 float | モーフウェイト。0 ~ 1の範囲
 
-* ### PmxMorphData CreateVertexMorph(string, Func<Vector3, Vector3>)
+* ### PmxMorphData CreateVertexMorph(Func<Vector3, Vector3>)
   頂点モーフを作成する
 
 型 | 説明
 ---|------------
-string | 生成する頂点モーフ名
-Func<Vector3, Vector3> | 頂点の座標が渡され、頂点モーフのオフセット量を返す。<br/>`lambda v: v * 2`なら三倍の大きさになる（1 + 2なので）
+Func<Vector3, Vector3> | 頂点の座標を引数にとり頂点モーフのオフセット量を返す関数。
