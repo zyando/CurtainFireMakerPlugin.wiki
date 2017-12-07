@@ -3,7 +3,7 @@
 ## 構文
 
 ```csharp
-public　abstract class Entity
+public abstract class Entity
 ```
 
 ## プロパティ
