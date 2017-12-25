@@ -29,19 +29,19 @@ public class Entity
 
 ## メソッド
 
-* ### OnSpawn()
+* ### void OnSpawn()
   ワールドに配置する
 
-* ### \_\_call__()
+* ### void \_\_call__()
   Pythonの特殊メソッド。OnSpawnと同義
 
-* ### OnDeath()
+* ### void OnDeath()
   ワールドから削除する
 
-* ### AddTask(PythonFunction, int, int, int, bool)
-  一定間隔でPythonFunctionを実行するタスクを追加する
+* ### voidAddTask(PythonFunction, int, int, int, bool)
+  一定間隔でPytho nFunctionを実行するタスクを追加する
   
-  | 型 | デフォルト値 | 説明 |
+  | 型 | デフォルト | 説明 |
   |---|---|---|
   | PythonFunction | | 実行する関数. Pythonから関数を渡すとこの型になる|
   | int | | 実行する間隔 |
