@@ -40,7 +40,7 @@ public class EntityShot : EntityShotBase
 * ### EntityShot(World, ShotProperty, EntityShot)
   
 | 型 | デフォルト | 説明 |
-|---|---|---|
+|:---:|---|---|
 | World| | 所属するワールド |
 | ShotProperty | | 弾のプロパティ |
 | EntityShot | null | 親エンティティ
@@ -48,7 +48,7 @@ public class EntityShot : EntityShotBase
 * ### EntityShot(World, ShotType, int, EntityShot)
   
 | 型 | デフォルト | 説明 |
-|---|---|---|
+|:---:|---|---|
 | World| | 所属するワールド |
 | ShotType | | 弾の種類 |
 | int | | 弾の色を24bitRGBで指定する
@@ -57,7 +57,7 @@ public class EntityShot : EntityShotBase
 * ### EntityShot(World, ShotType, int, short, EntityShot)
   
 | 型 | デフォルト | 説明 |
-|---|---|---|
+|:---:|---|---|
 | World| | 所属するワールド |
 | ShotType | | 弾の種類 |
 | int | | 弾の色を24bitRGBで指定する

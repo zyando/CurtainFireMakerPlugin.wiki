@@ -2,5 +2,6 @@ CurtainFireMakerPlugin–¼‘O‹óŠÔ
 
 ## \‘¢
 
-*  **CurtainFireMakerPlugin**
-    *  **[CurtainFireMakerPlugin.Entities](Entities)**
+*  **CurtainFireMakerPlugin.Entities**
+    *  [Entity](Entity)
+    *  [EntityShot](EntityShot)
