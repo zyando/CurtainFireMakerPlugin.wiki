@@ -1,6 +1,4 @@
-CurtainFireMakerPlugin–¼‘O‹óŠÔ
-
-## \‘¢
+CurtainFireMakerPluginåå‰ç©ºé–“
 
 *  **CurtainFireMakerPlugin.Entities**
     *  [Entity](Entity)
