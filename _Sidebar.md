@@ -6,7 +6,7 @@
 * [VecMath](VecMath)
 
 ### チュートリアル
-* [チュートリアル](チュートリアル)
+* [チュートリアル](https://github.com/zyando/CurtainFireScript/tree/master/Tutorial)
 
 ### 弾幕置き場
 * [CurtainFireScript](https://github.com/zyando/CurtainFireScript)
