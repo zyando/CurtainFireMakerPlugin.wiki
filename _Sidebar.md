@@ -2,7 +2,6 @@
 * [使用方法](使用方法)
 
 ### リファレンス
-* [CurtainFireMakerPlugin](CurtainFireMakerPlugin)
 * [VecMath](VecMath)
 
 ### チュートリアル
